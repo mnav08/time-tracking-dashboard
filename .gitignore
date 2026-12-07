@@ -23,6 +23,7 @@ dist-ssr
 *.sln
 *.sw?
 instructions
+docs/
 # Design files (please do not remove 🙂)
 *.sketch
 *.fig
