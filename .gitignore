@@ -22,7 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
-
+instructions
 # Design files (please do not remove 🙂)
 *.sketch
 *.fig
