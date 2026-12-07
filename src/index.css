@@ -1,1 +1,29 @@
 @import "tailwindcss";
+
+:root {
+  --app-purple-600: hsl(246, 80%, 60%);
+  --app-orange-300: hsl(15, 100%, 70%);
+  --app-blue-300: hsl(195, 74%, 62%);
+  --app-pink-400: hsl(348, 100%, 68%);
+  --app-green-400: hsl(145, 58%, 55%);
+  --app-purple-700: hsl(264, 64%, 52%);
+  --app-yellow-300: hsl(43, 84%, 65%);
+  --app-navy-950: hsl(226, 43%, 10%);
+  --app-navy-900: hsl(235, 46%, 20%);
+  --app-purple-500: hsl(235, 45%, 61%);
+  --app-navy-200: hsl(236, 100%, 87%);
+}
+
+@theme inline {
+  --color-app-purple-600: var(--app-purple-600);
+  --color-app-orange-300: var(--app-orange-300);
+  --color-app-blue-300: var(--app-blue-300);
+  --color-app-pink-400: var(--app-pink-400);
+  --color-app-green-400: var(--app-green-400);
+  --color-app-purple-700: var(--app-purple-700);
+  --color-app-yellow-300: var(--app-yellow-300);
+  --color-app-navy-950: var(--app-navy-950);
+  --color-app-navy-900: var(--app-navy-900);
+  --color-app-purple-500: var(--app-purple-500);
+  --color-app-navy-200: var(--app-navy-200);
+}
