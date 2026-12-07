@@ -18,3 +18,4 @@ const Card = ({ title, current, previous, timeframe }) => {
     </article>
   );
 };
+export default Card;
