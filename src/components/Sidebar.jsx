@@ -8,22 +8,6 @@ const Sidebar = () => {
         <small>Report for</small>
         <p>Jeremy Robson</p>
       </div>
-      <div className="categories bg-app-navy-900">
-        <fieldset>
-          <div>
-            <input type="radio" name="categories" id="daily" />
-            <label htmlFor="daily">Daily</label>
-          </div>
-          <div>
-            <input type="radio" name="categories" id="weekly" />
-            <label htmlFor="weekly">Weekly</label>
-          </div>
-          <div>
-            <input type="radio" name="categories" id="monthly" />
-            <label htmlFor="monthly">Monthly</label>
-          </div>
-        </fieldset>
-      </div>
     </section>
   );
 };
