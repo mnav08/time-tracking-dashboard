@@ -9,11 +9,11 @@ const Card = ({ title, current, previous, timeframe }) => {
   const timeframeLabel = timeframeLabels[timeframe] ?? timeframeLabels.daily;
 
   return (
-    <article>
+    <article className="p-2 border flex flex-col border-cyan-50 my-4 text-amber-50">
       <p>{title}</p>
       <p>{current}hrs</p>
       <p>
-        {timeframeLabel} -- {previous}hrs
+        {timeframeLabel} - {previous}hrs
       </p>
     </article>
   );
