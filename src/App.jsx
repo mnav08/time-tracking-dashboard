@@ -9,11 +9,11 @@ function App() {
   const [timeframe, setTimeframe] = useState("daily");
 
   return (
-    <div className="p-4 bg-app-navy-950 min-h-screen">
+    <main className="p-4 bg-app-navy-950 min-h-screen flex flex-col gap-6">
       <Sidebar />
       <RadioList timeframe={timeframe} onChange={setTimeframe} />
       <CardsGrid items={data} timeframeState={timeframe} />
-    </div>
+    </main>
   );
 }
 

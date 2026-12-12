@@ -1,1 +1,56 @@
-@import "tailwindcss";
+.outer-card {
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+.outer-card-Work {
+  background-image: url("./assets/images/icon-work.svg");
+  background-position: right 0.75rem top -0.5rem;
+  background-repeat: no-repeat;
+  background-size: 4.9375rem 4.9375rem;
+  background-color: var(--app-orange-300);
+  height: 2.625rem;
+}
+
+.outer-card-Play {
+  background-image: url("./assets/images/icon-play.svg");
+  background-position: right 0.75rem top -0.5rem;
+  background-repeat: no-repeat;
+  background-size: 4.9375rem 4.9375rem;
+  background-color: var(--app-blue-300);
+  height: 2.625rem;
+}
+
+.outer-card-Study {
+  background-image: url("./assets/images/icon-study.svg");
+  background-position: right 0.75rem top -0.5rem;
+  background-repeat: no-repeat;
+  background-size: 4.9375rem 4.9375rem;
+  background-color: var(--app-pink-400);
+  height: 2.625rem;
+}
+.outer-card-Exercise {
+  background-image: url("./assets/images/icon-exercise.svg");
+  background-position: right 0.75rem top -0.5rem;
+  background-repeat: no-repeat;
+  background-size: 4.9375rem 4.9375rem;
+  background-color: var(--app-green-400);
+  height: 2.625rem;
+}
+
+.outer-card-Social {
+  background-image: url("./assets/images/icon-social.svg");
+  background-position: right 0.75rem top -0.5rem;
+  background-repeat: no-repeat;
+  background-size: 4.9375rem 4.9375rem;
+  background-color: var(--app-purple-700);
+  height: 2.625rem;
+}
+
+.outer-card-self-care {
+  background-image: url("./assets/images/icon-self-care.svg");
+  background-position: right 0.75rem top -0.5rem;
+  background-repeat: no-repeat;
+  background-size: 4.9375rem 4.9375rem;
+  background-color: var(--app-yellow-300);
+  height: 2.625rem;
+}

@@ -9,13 +9,21 @@ const Card = ({ title, current, previous, timeframe }) => {
   const timeframeLabel = timeframeLabels[timeframe] ?? timeframeLabels.daily;
 
   return (
-    <article className="p-2 border flex flex-col border-cyan-50 my-4 text-amber-50">
-      <p>{title}</p>
-      <p>{current}hrs</p>
-      <p>
-        {timeframeLabel} - {previous}hrs
-      </p>
-    </article>
+    <div className="outer-card">
+      <div
+        className={
+          title === "Self Care" ? "outer-card-self-care" : `outer-card-${title}`
+        }
+        aria-hidden="true"
+      ></div>
+      <article className="relative -mt-2 min-h-37 rounded-xl bg-app-navy-900 px-6 py-5 text-amber-50">
+        <p className="mb-6 text-sm font-medium">{title}</p>
+        <p className="text-[2.5rem] leading-[1.1] font-light">{current}hrs</p>
+        <p className="mt-2 text-xs text-app-navy-200">
+          {timeframeLabel} - {previous}hrs
+        </p>
+      </article>
+    </div>
   );
 };
 export default Card;
