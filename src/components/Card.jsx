@@ -1,3 +1,5 @@
+import ellipsis from "../assets/images/icon-ellipsis.svg";
+
 const Card = ({ title, current, previous, timeframe }) => {
   const timeframeLabels = {
     daily: "Yesterday",
@@ -16,12 +18,18 @@ const Card = ({ title, current, previous, timeframe }) => {
         }
         aria-hidden="true"
       ></div>
-      <article className="relative -mt-2 min-h-37 rounded-xl bg-app-navy-900 px-6 py-5 text-amber-50">
-        <p className="mb-6 text-sm font-medium">{title}</p>
-        <p className="text-[2.5rem] leading-[1.1] font-light">{current}hrs</p>
-        <p className="mt-2 text-xs text-app-navy-200">
-          {timeframeLabel} - {previous}hrs
-        </p>
+      <article className="relative -mt-2 flex min-h-37 cursor-pointer justify-between rounded-xl bg-app-navy-900 px-4 py-5 text-amber-50 hover:bg-app-purple-500">
+        <div className="inner-left flex flex-col justify-center">
+          <p className="mb-6 text-lg font-bold">{title}</p>
+          <p className="text-[2.5rem] leading-[1.1]">{current}hrs</p>
+        </div>
+
+        <div className="inner-right ml-auto flex flex-col items-end justify-center gap-4">
+          <img src={ellipsis} alt="" className="block" width={25} />
+          <p className="mt-2 text-sm text-app-navy-200">
+            {timeframeLabel} - {previous}hrs
+          </p>
+        </div>
       </article>
     </div>
   );

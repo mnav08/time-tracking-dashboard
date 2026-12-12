@@ -7,7 +7,7 @@ const Sidebar = () => {
         <img
           src={avatar}
           alt="user profile picture"
-          width={100}
+          width={90}
           className=" border-white rounded-full border-4"
         />
       </div>
