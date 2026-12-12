@@ -44,7 +44,7 @@ Then crop/optimize/edit your image however you like, add it to your project, and
 ### Links
 
 - Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Live demo](https://your-live-site-url.com)
+- Live Site URL: [Live demo](https://mnav08.github.io/time-tracking-dashboard/)
 
 ## My process
 
