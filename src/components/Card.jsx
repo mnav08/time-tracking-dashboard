@@ -1,6 +1,6 @@
 import ellipsis from "../assets/images/icon-ellipsis.svg";
 
-const Card = ({ title, current, previous, timeframe }) => {
+const Card = ({ title, current, previous, timeframe, className = "" }) => {
   const timeframeLabels = {
     daily: "Yesterday",
     weekly: "Last Week",
@@ -11,7 +11,7 @@ const Card = ({ title, current, previous, timeframe }) => {
   const timeframeLabel = timeframeLabels[timeframe] ?? timeframeLabels.daily;
 
   return (
-    <div className="outer-card">
+    <div className={`outer-card ${className}`}>
       <div
         className={
           title === "Self Care" ? "outer-card-self-care" : `outer-card-${title}`

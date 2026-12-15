@@ -5,7 +5,7 @@ import Card from "./Card";
  * 'timeframeState' state passed as prop from App.jsx
  */
 const CardsGrid = ({ items, timeframeState }) => (
-  <section className="flex flex-col gap-6">
+  <section className="flex flex-col gap-6 grid-container">
     {items.map((item) => {
       const timeframe = item.timeframes[timeframeState]; //selected timeframe by user
 
@@ -16,6 +16,7 @@ const CardsGrid = ({ items, timeframeState }) => (
           timeframe={timeframeState}
           current={timeframe.current}
           previous={timeframe.previous}
+          className="grid-card"
         />
       );
     })}

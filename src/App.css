@@ -54,3 +54,104 @@
   background-color: var(--app-yellow-300);
   height: 2.625rem;
 }
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .dashboard-layout {
+    inline-size: min(calc(100% - 3rem), 69.375rem);
+    margin-inline: auto;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-rows: repeat(2, auto);
+    align-content: center;
+    gap: 1.875rem;
+  }
+
+  .dashboard-profile {
+    grid-row: span 2;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 0.75rem;
+    background-color: var(--app-navy-900);
+  }
+
+  .dashboard-profile > section {
+    flex: 2;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 2.5rem;
+    padding: 2rem 1.5rem;
+    border: 0;
+  }
+
+  .dashboard-profile > section img {
+    width: 4rem;
+  }
+
+  .dashboard-profile fieldset {
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 1rem 1.5rem;
+    background-color: transparent;
+  }
+
+  .dashboard-profile fieldset > div {
+    width: 100%;
+  }
+
+  .dashboard-profile label {
+    min-height: 2rem;
+  }
+
+  .grid-container {
+    grid-column: span 3;
+    grid-row: span 2;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(2, 11.375rem);
+    gap: 1.875rem;
+  }
+
+  .grid-card article {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-rows: auto auto auto;
+    align-items: center;
+    gap: 0.75rem 0;
+  }
+
+  .grid-card .inner-left,
+  .grid-card .inner-right {
+    display: contents;
+  }
+
+  .grid-card .inner-left > p:first-child {
+    grid-row: 1;
+    grid-column: 1;
+    margin-bottom: 0;
+    font-size: 0.875rem;
+  }
+
+  .grid-card .inner-right > img {
+    grid-row: 1;
+    grid-column: 2;
+    justify-self: end;
+  }
+
+  .grid-card .inner-left > p:nth-child(2) {
+    grid-row: 2;
+    grid-column: 1 / -1;
+  }
+
+  .grid-card .inner-right > p {
+    grid-row: 3;
+    grid-column: 1 / -1;
+    margin-top: 0;
+    font-size: 0.75rem;
+  }
+}
